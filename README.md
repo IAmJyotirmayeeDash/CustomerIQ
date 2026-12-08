@@ -17,7 +17,7 @@ The goal is to move beyond sales reporting and answer a critical business questi
 
 - **SQL Server:** Data extraction, data cleaning, transformation, and querying.
 - **Python:** Data manipulation, RFM calculations, statistical analysis, and customer segmentation.
-- **Power BI:** Data visualization and interactive business intelligence dashboard. *(Include once implemented.)*
+- **Power BI:** Data visualization and interactive business intelligence dashboard.
 
 ## 📁 Project Workflow
 
