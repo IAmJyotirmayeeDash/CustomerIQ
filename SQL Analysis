@@ -4,7 +4,7 @@
 
 SQL Server was used as the initial data preparation and validation layer for the Online Retail dataset. The objective was to consolidate two years of retail transaction data, inspect data quality, standardize important fields, and prepare a consistent dataset for further analysis using Python.
 
-## 2. Operations Performed
+## Operations Performed
 
 | Operation | Purpose & Application |
 |---|---|
@@ -15,7 +15,7 @@ SQL Server was used as the initial data preparation and validation layer for the
 | Data Validation | Verified successful date and price conversions and checked the consolidated record count. |
 | Data Export | Exported the consolidated dataset into CSV format for further processing in Python. |
 
-## 3. Sample SQL Queries
+## Sample SQL Queries
 
 **A. Data Consolidation**
 
