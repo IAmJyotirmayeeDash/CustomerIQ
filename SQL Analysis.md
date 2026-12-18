@@ -2,13 +2,13 @@
 
 ## Purpose of SQL
 
-SQL Server was used as the initial data preparation and validation layer for the Online Retail dataset. The goal was to consolidate two years of retail transaction data, standardize important fields, and prepare a consistent dataset for further analysis in Python and Power BI.
+I used SQL Server as the initial data preparation and validation layer for my Online Retail project. My objective was to combine two years of retail transaction data, standardize important fields, check data quality, and prepare a consistent dataset for further analysis using Python and Power BI.
 
-## Why SQL Instead of Python?
+Why SQL Instead of Python?
 
-SQL was chosen for the initial stage because it allows efficient handling of large datasets directly within a database. It also provides structured operations for combining tables, checking data quality, identifying duplicates, and validating data before exporting it for further analysis.
+I chose SQL for the initial data preparation because it allowed me to work directly with a large dataset in a structured database environment. I used it to combine tables, inspect data quality, identify duplicates, and standardize data types before moving to Python.
 
-Python was then used for more advanced data manipulation, RFM calculations, and customer segmentation.
+I then used Python for more advanced data manipulation, RFM calculations, and customer segmentation.
 
 ## Operations Performed Through SQL
 
